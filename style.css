@@ -1,5 +1,7 @@
 
-/* GENERAL SETTINGS */
+/* ==============================
+   GENERAL SETTINGS
+================================ */
 
 * {
     margin: 0;
@@ -27,14 +29,16 @@ section {
     padding: 90px 9%;
 }
 
-/* NAVIGATION */
+/* ==============================
+   NAVIGATION
+================================ */
 
 header {
     background: #ffffff;
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
 }
 
 .navbar {
@@ -72,7 +76,9 @@ header {
     color: #8756df;
 }
 
-/* HOME SECTION */
+/* ==============================
+   HOME SECTION
+================================ */
 
 .home {
     min-height: 85vh;
@@ -124,7 +130,7 @@ header {
 .btn {
     display: inline-block;
     background: #8154d6;
-    color: white;
+    color: #ffffff;
     border: none;
     padding: 13px 28px;
     border-radius: 8px;
@@ -154,7 +160,9 @@ header {
     box-shadow: 0 10px 30px rgba(93, 55, 153, 0.15);
 }
 
-/* SECTION HEADINGS */
+/* ==============================
+   SECTION HEADINGS
+================================ */
 
 .section-heading {
     text-align: center;
@@ -175,13 +183,15 @@ header {
 }
 
 .section-heading p {
-    color: #777;
+    color: #777777;
     margin-top: 10px;
 }
 
-/* ABOUT SECTION */
+/* ==============================
+   ABOUT SECTION
+================================ */
 
-.about {
+#about {
     background: #ffffff;
 }
 
@@ -192,7 +202,7 @@ header {
     background: #faf8ff;
     border-left: 5px solid #8756df;
     border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
 }
 
 .about-card p {
@@ -201,7 +211,9 @@ header {
     line-height: 2;
 }
 
-/* SKILLS SECTION */
+/* ==============================
+   SKILLS SECTION
+================================ */
 
 .skills-container {
     display: grid;
@@ -215,7 +227,7 @@ header {
     border-radius: 12px;
     text-align: center;
     border: 1px solid #eee7fa;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
     transition: 0.3s;
 }
 
@@ -231,7 +243,7 @@ header {
 }
 
 .skill-card p {
-    color: #777;
+    color: #777777;
     margin-bottom: 15px;
 }
 
@@ -253,9 +265,11 @@ header {
     color: #2673a9;
 }
 
-/* PROJECTS SECTION */
+/* ==============================
+   PROJECTS SECTION
+================================ */
 
-.projects {
+#projects {
     background: #ffffff;
 }
 
@@ -271,7 +285,7 @@ header {
     padding: 30px;
     border: 1px solid #e9e0f7;
     border-radius: 14px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
     transition: 0.3s;
 }
 
@@ -304,20 +318,6 @@ header {
     border-radius: 20px;
 }
 
-.project-card h4 {
-    margin: 20px 0 10px;
-}
-
-.feature-list {
-    padding-left: 20px;
-    color: #625d70;
-    margin-bottom: 20px;
-}
-
-.feature-list li {
-    margin-bottom: 7px;
-}
-
 .tech-stack {
     display: flex;
     flex-wrap: wrap;
@@ -344,7 +344,9 @@ header {
     font-weight: bold;
 }
 
-/* EDUCATION SECTION */
+/* ==============================
+   EDUCATION SECTION
+================================ */
 
 .education-card {
     max-width: 700px;
@@ -356,7 +358,7 @@ header {
     gap: 25px;
     border-radius: 14px;
     border: 1px solid #eee7fa;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
 }
 
 .education-icon {
@@ -388,9 +390,11 @@ header {
     font-weight: bold;
 }
 
-/* CONTACT SECTION */
+/* ==============================
+   CONTACT SECTION
+================================ */
 
-.contact {
+#contact {
     background: #ffffff;
 }
 
@@ -460,17 +464,48 @@ header {
     width: fit-content;
 }
 
-/* FOOTER */
+/* ==============================
+   FOOTER
+================================ */
 
 footer {
     background: #2e2341;
-    color: white;
+    color: #ffffff;
     text-align: center;
     padding: 22px;
     font-size: 14px;
 }
 
-/* RESPONSIVE DESIGN */
+/* ==============================
+   BACK TO TOP BUTTON
+================================ */
+
+#topButton {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #6c4ce4;
+    color: #ffffff;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+#topButton:hover {
+    background: #5032bd;
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
 
 @media (max-width: 900px) {
 
